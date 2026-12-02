@@ -7,17 +7,7 @@
   <strong>Website para registro do capital de graças e das conquistas do Monumento dos Heróis, no Santuário Mãe Rainha (Olinda e Recife)</strong>
 </p>
 
-<p align="center">
-  <a href="https://www.figma.com/design/Ni8tlwXhKfQiBBO6guTXGh/Capital%C3%A1rio---Encontro-Nacional-2026?node-id=8-231&t=sFat4ybT2MSqLsI1-1">
-    <img src="https://img.shields.io/badge/Figma-Design-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma Design" />
-  </a>
-  <a href="https://kit.svelte.dev/">
-    <img src="https://img.shields.io/badge/SvelteKit-Framework-FF3E00?style=for-the-badge&logo=svelte&logoColor=white" alt="SvelteKit" />
-  </a>
-  <a href="https://www.typescriptlang.org/">
-    <img src="https://img.shields.io/badge/TypeScript-Language-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  </a>
-</p>
+<img src="./src/lib/assets/logo-text-dark.png" width="200" alt="Logo do Santuário Mãe Rainha" />
 
 <br>
 
@@ -25,15 +15,15 @@
 
 ## 📋 Índice
 
-- [🎨 Design](#-design)
+- [Configuração do Capitalário](#configuração-do-capitalário)
+- [🎨 Identidade visual](#-identidade-visual)
 - [🚀 Como Executar Localmente](#-como-executar-localmente)
-- [👥 Desenvolvedores](#-desenvolvedores)
 
 ---
 
-## Configuração do capitalário
+## Configuração do Capitalário
 
-O contador é compartilhado e salvo na chave `current` do Upstash Redis. Uma chave ausente começa em zero no primeiro registro; não use o mesmo banco do projeto anterior se os contadores precisarem ser independentes.
+O visual e as marcas existentes são provisórios, aguardando a identidade visual da nova conquista. O contador é compartilhado e salvo na chave `current` do Upstash Redis. Uma chave ausente começa em zero no primeiro registro; não use o mesmo banco do projeto anterior se os contadores precisarem ser independentes.
 
 Em desenvolvimento, configure `config.local.json`, que é ignorado pelo Git. Se ele ainda não existir, crie-o a partir de `config.local.example.json`; preencha `KV_REST_API_URL` e `KV_REST_API_TOKEN` com as credenciais do Upstash. Os valores do JSON devem ser strings. Reinicie o servidor local depois de editar o arquivo. Variáveis já presentes no ambiente têm precedência. Sem credenciais válidas, as conquistas podem ser visualizadas, mas o contador mostra uma mensagem de indisponibilidade.
 
@@ -52,6 +42,7 @@ Adicione as imagens em `static/conquistas/`, conforme as instruções nessa past
 
 Execute `npm test` para verificar as regras das conquistas e `npm run check` para verificar os tipos e componentes.
 
+
 ---
 
 ## 🎨 Identidade visual
@@ -68,14 +59,6 @@ A identidade segue a logo do Santuário Mãe Rainha e a foto do monumento. Os to
 | `background` | `#f7f1e3` | pergaminho (fundo claro) |
 
 Títulos e o número do contador usam **Cinzel**; o texto corrido usa **Montserrat**. O tema escuro usa azul profundo (`#0b0b2e`) com ouro, e a logo aparece sobre uma placa clara para manter a leitura.
-
----
-
-## 🎨 Design
-
-O design completo do projeto está disponível no Figma. Você pode visualizar todas as telas, componentes e especificações acessando o link abaixo:
-
-🔗 **[Visualizar Design no Figma](https://www.figma.com/design/Ni8tlwXhKfQiBBO6guTXGh/Capital%C3%A1rio---Encontro-Nacional-2026?node-id=8-231&t=sFat4ybT2MSqLsI1-1)**
 
 ---
 
@@ -102,31 +85,10 @@ npm install
 npm run dev
 ```
 
-O projeto estará disponível em `http://localhost:5173` 🎉
-
----
-
-## 👥 Desenvolvedores
-
-<table>
-  <tr>
-    <td align="center">
-      <a href="https://github.com/Gabriel-RQ">
-        <img src="https://github.com/Gabriel-RQ.png" width="100" alt="Gabriel R. de Queiroz"/><br />
-        <sub><b>Gabriel R. de Queiroz</b></sub>
-      </a>
-    </td>
-    <td align="center">
-      <a href="https://github.com/dedeferreira">
-        <img src="https://github.com/dedeferreira.png" width="100" alt="André Ferreira"/><br />
-        <sub><b>André Ferreira</b></sub>
-      </a>
-    </td>
-  </tr>
-</table>
+O projeto estará disponível em `http://localhost:5173`.
 
 ---
 
 <p align="center">
-  Feito com ❤️ para o Santuário Mãe Rainha
+©Gui-hmm
 </p>
