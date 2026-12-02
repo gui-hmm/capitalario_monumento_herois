@@ -7,7 +7,9 @@
   <strong>Website para registro do capital de graças e das conquistas do Monumento dos Heróis, no Santuário Mãe Rainha (Olinda e Recife)</strong>
 </p>
 
-<img src="./src/lib/assets/logo-text-dark.png" width="200" alt="Logo do Santuário Mãe Rainha" />
+<p align="center">
+  <img src="./src/lib/assets/logo-text-dark.png" width="300" alt="Logo do Santuário Mãe Rainha" />
+</p>
 
 <br>
 
