@@ -1,0 +1,1 @@
+Adicione as imagens como `conquista-1.webp`, `conquista-2.webp`, `conquista-3.webp`, `conquista-4.webp` e `conquista-5.webp`. Os caminhos podem ser alterados em `src/lib/server/achievements.ts`. Enquanto uma imagem nao estiver disponivel, sera exibido um espaco provisório.

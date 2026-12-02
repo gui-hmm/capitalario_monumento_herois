@@ -1,0 +1,151 @@
+@import "tailwindcss";
+
+/*
+ * Identidade visual — Santuário Mãe Rainha (Olinda e Recife)
+ * Paleta extraída da logo do santuário e da foto do monumento.
+ *   navy  #000064  azul da logo
+ *   gold  #ffcd00  amarelo dos raios da logo (e da luz da lanterna)
+ *   stone #98662b  pedra do monumento
+ *   bronze #6b4423 placa de bronze
+ *   ivy   #5c6b2a  hera do monumento
+ *   parchment #f7f1e3  fundo claro quente
+ */
+@theme {
+  --color-navy: #000064;
+  --color-gold: #ffcd00;
+  --color-gold-border: #c99a00;
+  --color-stone: #98662b;
+  --color-stone-border: #6b4423;
+  --color-ivy: #5c6b2a;
+
+  /* papéis usados pelos componentes */
+  --color-primary: #000064;
+  --color-secondary: #000064;
+  --color-tertiary: #5c6b2a;
+  --color-background: #f7f1e3;
+
+  --font-display: "Cinzel", "Trajan Pro", Georgia, serif;
+}
+
+* {
+  @apply outline-blue-600 outline-offset-0;
+}
+
+:root {
+  --page-background: #f7f1e3;
+  --page-glow: rgb(255 205 0 / 0.2);
+  --page-text: #000064;
+  --counter-text: #000064;
+  --card-background: #fffdf7;
+  --card-border: #dccfae;
+  --image-background: #efe6d0;
+  --button-base: #000064;
+  --logo-plate: transparent;
+  background-color: var(--page-background);
+  background-image: radial-gradient(
+    ellipse 70% 40% at 50% 0%,
+    var(--page-glow),
+    transparent 70%
+  );
+  background-repeat: no-repeat;
+  color: var(--page-text);
+  color-scheme: light;
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: normal;
+  font-style: normal;
+}
+
+:root[data-theme="dark"] {
+  --page-background: #0b0b2e;
+  --page-glow: rgb(255 205 0 / 0.12);
+  --page-text: #f3ecd9;
+  --counter-text: #ffcd00;
+  --card-background: #16164a;
+  --card-border: #3a3a7a;
+  --image-background: #1f1f5a;
+  --button-base: #4a4ab0;
+  --logo-plate: #f7f1e3;
+  --color-primary: #ffd633;
+  --color-secondary: #f3ecd9;
+  --color-background: #0b0b2e;
+  color-scheme: dark;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  letter-spacing: 0.02em;
+}
+
+body {
+  @apply size-full py-5 px-4;
+
+  @variant lg {
+    @apply py-15 px-16;
+  }
+}
+
+.site-header {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100px;
+  max-width: 80rem;
+  margin: 0 auto;
+}
+
+.logo-plate img {
+  display: block;
+  width: auto;
+  height: 84px;
+}
+
+:root[data-theme="dark"] .brand-kicker {
+  color: var(--color-gold);
+}
+
+.site-logo {
+  display: block;
+  width: auto;
+  max-width: calc(100% - 112px);
+  height: 120px;
+  object-fit: contain;
+}
+
+.site-logo-dark {
+  display: none;
+}
+
+:root[data-theme="dark"] .site-logo-light {
+  display: none;
+}
+
+:root[data-theme="dark"] .site-logo-dark {
+  display: block;
+}
+
+@media (min-width: 1024px) {
+  .site-logo {
+    height: 150px;
+  }
+}
+
+.theme-toggle {
+  position: absolute;
+  right: 0;
+  top: 0;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  color: var(--page-text);
+  background: var(--card-background);
+  border: 1px solid var(--card-border);
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.counter-text { color: var(--counter-text); }
